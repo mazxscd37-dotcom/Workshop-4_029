@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <meta charset="UTF-8">
+    <title>คำนวณเกรด</title>
+</head>
+<body>
+    <h1>มหาวิทยาลัยราชภัฏนครปฐม</h1>
+
+    <input id="score" type="number" placeholder="ใส่คะแนนเพื่อคำนวณเกรด">
+    <button onclick="calculateGrade()">Submit</button>
+
+    <h1 id="grade">Grade: </h1>
+
+    <script>
+        function calculateGrade() {
+            let score = Number(document.getElementById("score").value);
+            let grade = "";
+
+            if (score >= 80 && score <= 100) {
+                grade = "A";
+            } else if (score >= 75) {
+                grade = "B+";
+            } else if (score >= 70) {
+                grade = "B";
+            } else if (score >= 65) {
+                grade = "C+";
+            } else if (score >= 60) {
+                grade = "C";
+            } else if (score >= 55) {
+                grade = "D+";
+            } else if (score >= 50) {
+                grade = "D";
+            } else if (score >= 0) {
+                grade = "F";
+            } else {
+                grade = "คะแนนไม่ถูกต้อง";
+            }
+
+            document.getElementById("grade").innerHTML = "Grade: " + grade;
+        }
+    </script>
+</body>
+</html>

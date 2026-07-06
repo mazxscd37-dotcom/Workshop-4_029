@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html>
+    <head>
+
+    </head>
+    <body>
+    <h1>มหาวิทยาลัยราชภาฎนครปฐม</h1>
+    <p class="wlcome">ยินดีต้อนรับ</p>
+    <p id="message">สาขาวิทยาการคอมพิวเตอร์</p>
+    <p></p>
+    <p></p>
+    <p></p>
+    <img src="https://gdb.voanews.com/eea0b145-95d4-4532-9c69-d0fcd1833d53_cx0_cy25_cw0_w1023_r1_s.jpg">
+    <script>
+        const imgElem=document.querySelector("img");
+        ("img");
+        imgElem.src="https://c.pxhere.com/photos/8c/8d/monkey_mandrill_animal_portrait_view_look_zoo_zoo_augsburg_primates-797583.jpg!d";
+       imgElem.setAttribute("height", "200");
+        const element1=document.getElementById("message");
+       element1.innerHTML="<strong>Computer Science</strong>";
+       
+       const element2=document.querySelector("#message");
+        element2.textContent+= "NPRU";
+
+        const element3=document.querySelectorAll("p");
+        element3[0].textContent = "xxxxxxXxxx";
+        element3.forEach((element) =>{
+            element.textContent="xxxxxxXxxx";
+            element.style.color = "black";
+            element.style.fontSize = "20px";     
+        });
+
+        const newElem = document.createElement
+        ("h2");
+        newElem.textContent = "Computer Science @ NPRU";
+        document.body.appendChild(newElem);
+
+    </script>
+    </body>
+
+</html>
